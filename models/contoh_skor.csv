@@ -1,0 +1,9 @@
+loan_id,score,pd,tier,keputusan
+L00001,571.1,0.0517,C - Tinggi,Tinjau manual
+L00002,536.1,0.1548,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00003,414.0,0.9265,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00004,475.3,0.6007,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00005,533.6,0.1664,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00006,517.9,0.2561,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00007,439.6,0.8387,D - Sangat Tinggi,Tolak / minta agunan tambahan
+L00008,603.1,0.0176,B - Sedang,Setujui dengan limit standar

@@ -1,0 +1,60 @@
+{
+  "metrics": {
+    "roc_auc": 0.906,
+    "n_train": 1050,
+    "n_test": 350,
+    "features_selected": [
+      "omzet_bulanan",
+      "laba_bulanan",
+      "lama_usaha_tahun",
+      "riwayat_telat",
+      "plafon",
+      "jumlah_tanggungan",
+      "agunan"
+    ],
+    "iv": [
+      {
+        "feature": "plafon",
+        "iv": 1.6516,
+        "kekuatan": "Sangat kuat"
+      },
+      {
+        "feature": "riwayat_telat",
+        "iv": 0.3705,
+        "kekuatan": "Kuat"
+      },
+      {
+        "feature": "omzet_bulanan",
+        "iv": 0.2754,
+        "kekuatan": "Sedang"
+      },
+      {
+        "feature": "laba_bulanan",
+        "iv": 0.2545,
+        "kekuatan": "Sedang"
+      },
+      {
+        "feature": "jumlah_tanggungan",
+        "iv": 0.2164,
+        "kekuatan": "Sedang"
+      },
+      {
+        "feature": "lama_usaha_tahun",
+        "iv": 0.1475,
+        "kekuatan": "Sedang"
+      },
+      {
+        "feature": "agunan",
+        "iv": 0.0642,
+        "kekuatan": "Lemah"
+      },
+      {
+        "feature": "sektor",
+        "iv": 0.0111,
+        "kekuatan": "Lemah"
+      }
+    ]
+  },
+  "pdo": 20.0,
+  "base_score": 600.0
+}
