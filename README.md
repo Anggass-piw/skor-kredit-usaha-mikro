@@ -1,6 +1,12 @@
 # skor-kredit-usaha-mikro
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Ekonomi%20%26%20UMKM-EC4899?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Credit scoring usaha mikro: binning WOE/IV, regresi logistik berbasis WOE, konversi ke skor kredit (PDO 20), dan tier risiko dengan rekomendasi keputusan.
+
+![Preview skor-kredit-usaha-mikro](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -37,3 +43,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
